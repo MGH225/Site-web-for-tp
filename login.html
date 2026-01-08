@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - CUK Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/Scuk.css">
+    <style>
+        body { background: linear-gradient(135deg, #002a62 0%, #004aad 100%); height: 100vh; display: flex; align-items: center; }
+        .login-card { border: none; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card login-card p-4">
+                <div class="text-center mb-4">
+                    <h3 class="text-primary fw-bold"> CUK-UNIKIN</h3>
+                    <p class="text-muted">Portail de Gestion des Patients</p>
+                </div>
+                <form action="patients.html"> <div class="mb-3">
+                        <label class="form-label">Identifiant Personnel</label>
+                        <input type="text" class="form-control" placeholder="Nom d'utilisateur" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Mot de passe</label>
+                        <input type="password" class="form-control" placeholder="********" required>
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="remember">
+                        <label class="form-check-label" for="remember">Se souvenir de moi</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 btn-lg shadow">Se connecter</button>
+                </form>
+                <div class="text-center mt-3">
+                    <a href="index.html" class="text-decoration-none small text-muted">← Retour au site public</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

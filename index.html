@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Cliniques Universitaires de Kinshasa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/Scuk.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">s
+            <a class="navbar-brand" href="index.html"><img src="images/logo.png" alt="Logo" style="height: 50px;"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Institution</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="historique.html">I.1 Historique</a></li>
+                            <li><a class="dropdown-item" href="geographie.html">I.2 Situation Géo</a></li>
+                            <li><a class="dropdown-item" href="organigramme.html">I.3 Organigramme</a></li>
+                            <li><a class="dropdown-item" href="structure.html">I.4 Structure</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="patients.html">Gestion Patients</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero mt-5">
+        <div class="container">
+            <h1 class="display-4">Cliniques Universitaires de Kinshasa</h1>
+            <p class="lead">Excellence - Soins - Recherche - Enseignement</p>
+            <a href="patients.html" class="btn btn-outline-light btn-lg mt-3">Accéder à l'Espace Patient</a>
+        </div>
+    </header>
+
+    <div class="container my-5">
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="card p-3 mb-3 shadow-sm">
+                    <i class="fas fa-user-md fa-3x text-primary mb-3"></i>
+                    <h4>Nos Médecins</h4>
+                    <p>Les meilleurs spécialistes formés à l'UNIKIN.</p>
+                    <a href="medecins.html" class="btn btn-primary btn-sm">Voir l'équipe</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 mb-3 shadow-sm">
+                    <i class="fas fa-procedures fa-3x text-success mb-3"></i>
+                    <h4>Nos Services</h4>
+                    <p>De la pédiatrie à la chirurgie complexe.</p>
+                    <a href="services.html" class="btn btn-success btn-sm">Voir les services</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 mb-3 shadow-sm">
+                    <i class="fas fa-map-marker-alt fa-3x text-danger mb-3"></i>
+                    <h4>Nous trouver</h4>
+                    <p>Mont Amba, Commune de Lemba.</p>
+                    <a href="geographie.html" class="btn btn-danger btn-sm">Plan d'accès</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center">
+        <p>&copy; 2024 Cliniques Universitaires de Kinshasa - Projet Informatique L2</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

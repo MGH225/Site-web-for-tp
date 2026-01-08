@@ -1,0 +1,60 @@
+:root {
+    --cuk-blue: #004aad; /* Bleu officiel style UNIKIN */
+    --cuk-dark: #002a62;
+    --cuk-light: #f0f4f8;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cuk-light);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--cuk-dark);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+    background-color: var(--cuk-dark);
+    color: white;
+    padding: 20px 0;
+}
+
+/* Hero Section (Page d'accueil) */
+.hero {
+    background: linear-gradient(rgba(0, 42, 98, 0.8), rgba(0, 42, 98, 0.8)), url('https://source.unsplash.com/1600x900/?hospital,building');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--cuk-blue);
+    background-image: url('../images/batiment.jpg');
+}
+
+/* Titres */
+h2 {
+    color: var(--cuk-blue);
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Sidebar pour le dashboard patient */
+.sidebar {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
